@@ -57,7 +57,7 @@ function Expensivetracke() {
         date.textContent = value.userdate;
         const amount = document.createElement("p");
         amount.classList.add("Amount");
-        amount.textContent = `Γé╣${value.useramount}`;
+        amount.textContent = `₹${value.useramount}`;
         const deleteIcon = document.createElement("i");
         deleteIcon.classList.add("fa-solid", "fa-trash");
         deleteIcon.addEventListener("click",function(){
@@ -115,9 +115,9 @@ function calculateTotal()
   const totalkarcha=totalIcome-totalExpensive;
   console.log("totalbalance:",totalkarcha);
  console.log("total Expensive",totalExpensive)
- income.textContent = `Γé╣${totalIcome}`;
- expensive.textContent=`Γé╣${totalExpensive}`;
-   totalBalance.textContent=`Γé╣${totalkarcha}`;
+ income.textContent = `₹${totalIcome}`;
+ expensive.textContent=`₹${totalExpensive}`;
+   totalBalance.textContent=`₹${totalkarcha}`;
 }
 //yaha per bhai hm localstorage  sain data bhar nikalanege
 const usersavedata=localStorage.getItem("myExpenses");
